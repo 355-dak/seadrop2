@@ -1,0 +1,45 @@
+{
+  "name": "portify",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "live": "pm2 start npm -- start",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@legendapp/state": "^2.1.15",
+    "@paypal/paypal-js": "^8.2.0",
+    "@paypal/react-paypal-js": "^8.8.3",
+    "@stripe/react-stripe-js": "^3.7.0",
+    "@stripe/stripe-js": "^7.3.0",
+    "@types/js-cookie": "^3.0.6",
+    "axios": "^1.7.9",
+    "cors": "^2.8.5",
+    "cross-env": "^7.0.3",
+    "js-cookie": "^3.0.5",
+    "laravel-echo": "^2.1.6",
+    "lucide-react": "^0.475.0",
+    "next": "15.1.5",
+    "pusher": "^5.2.0",
+    "pusher-js": "^8.4.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-hot-toast": "^2.5.2",
+    "react-icons": "^5.5.0",
+    "react-select": "^5.10.2",
+    "stripe": "^18.1.0",
+    "tailwind-scrollbar-hide": "^2.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "postcss": "^8",
+    "sass": "^1.83.4",
+    "tailwindcss": "^3.4.1",
+    "typescript": "^5"
+  }
+}
